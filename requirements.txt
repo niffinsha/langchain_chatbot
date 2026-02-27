@@ -1,0 +1,21 @@
+#langchain imports
+langchain
+langchain-groq
+langchain-community
+
+#api imports
+fastapi[standard]
+uvicorn
+
+#tools imports
+duckduckgo-search
+beautifulsoup4
+requests
+
+#database imports
+sqlmodel
+pydantic-settings
+psycopg[binary]
+
+
+streamlit
